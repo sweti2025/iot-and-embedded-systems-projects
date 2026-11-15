@@ -16,6 +16,12 @@ the **MbedO** browser-based simulator.
 Each project folder has its own README with board details, components, pin-level
 circuit connections, code and available screenshots.
 
+## Upload status
+
+Documentation and code are up. Report PDFs, screenshot images and Task 0
+evidence are still being added; until then, document names appear in the
+READMEs but the files are not yet in the folders.
+
 ## Provenance
 
 - Task 3 code is the run-used source reproduced from the approved Working Document
