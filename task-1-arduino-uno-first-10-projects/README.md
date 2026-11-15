@@ -2,7 +2,7 @@
 
 The first internship task set: ten Arduino Uno R3 projects simulated on the MbedO
 browser simulator, reported on 10 November 2026 in the internship project report
-(`IoT-and-Embedded-Systems-Internship-Project-Report.pdf`).
+(`IoT-and-Embedded-Systems-Internship-Project-Report.pdf` - to be added).
 
 Projects: #86 Smart Weather Station, #92 Rain and Wind Simulator, #94 RFID Servo LCD
 Access System, #96 PIR Motion Zone Alert, #99 Auto Night Light, #101 Ultrasonic
