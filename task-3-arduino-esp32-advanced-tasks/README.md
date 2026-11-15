@@ -8,11 +8,11 @@ Each project folder has:
   connections, observed results, simulator issues) plus the Bug Report entry for that project
 - `sketch.ino` - the run-used source code, reproduced from the Working Document without
   functional edits (task #121 is marked there as a reference implementation)
-- screenshots - circuit diagram, serial monitor and execution captures from the reports
+- screenshots - circuit diagram, serial monitor and execution captures from the reports (to be added)
 
 Documents:
-- `Working-Document-Arduino-ESP32-Ten-Tasks.pdf` - 36-page implementation record for all ten tasks
-- `Bug-Report-Arduino-ESP32-Ten-Tasks.pdf` / `.docx` - 11-page approved bug report, one page per project
+- `Working-Document-Arduino-ESP32-Ten-Tasks.pdf` - 36-page implementation record for all ten tasks (to be added)
+- `Bug-Report-Arduino-ESP32-Ten-Tasks.pdf` / `.docx` - 11-page approved bug report, one page per project (to be added)
 
 Where the reports say an issue has no confirmed fix, that is stated in the project README;
 nothing here claims a fully working end state for tasks with open issues.
