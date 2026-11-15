@@ -1,8 +1,9 @@
 # IoT and Embedded Systems Projects
 
 Internship task work at Tarcin Robotics LLP (IoT & Embedded Systems), from admission
-through the latest task set, organized by task. All projects were built and tested on
-the **MbedO** browser-based simulator.
+through the latest task set, organized by task. Task work targeted the **MbedO** browser-based simulator; where a
+folder contains the official task reference instead of a verified run, or a result
+could not be confirmed, the READMEs say so plainly.
 
 ## Tasks
 
