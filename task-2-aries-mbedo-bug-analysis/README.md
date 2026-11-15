@@ -6,8 +6,8 @@ projects on the MbedO browser simulator (12-13 November 2026): projects 121, 122
 BUG-012), reproduction steps, per-project circuit connection tables and screenshot
 evidence.
 
-- `Bug-Report-MbedO-ARIES-Ten-Projects.pdf` - the full 30-page report
-- `evidence-figures/` - screenshot evidence extracted from the report, named by report page
+- `Bug-Report-MbedO-ARIES-Ten-Projects.pdf` - the full 30-page report (to be added)
+- `evidence-figures/` - screenshot evidence extracted from the report, named by report page (to be added)
 - one folder per project with the defects recorded against it and the official MbedO
   task reference (guide under test) including its code
 
