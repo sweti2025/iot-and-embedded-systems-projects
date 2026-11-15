@@ -1,2 +1,29 @@
-# tarcin-internship-projects
-IoT &amp; Embedded Systems internship projects at Tarcin Robotics - Arduino Uno, Arduino+ESP32 advanced tasks and VEGA ARIES v3 work on the MbedO simulator, with code, circuit details, screenshots, Working Document and Bug Reports.
+# IoT and Embedded Systems Projects
+
+Internship task work at Tarcin Robotics LLP (IoT & Embedded Systems), from admission
+through the latest task set, organized by task. All projects were built and tested on
+the **MbedO** browser-based simulator.
+
+## Tasks
+
+| Folder | Task | Board(s) | Projects | Key documents |
+| --- | --- | --- | --- | --- |
+| `task-0-admission-project/` | Task 0 - admission / hiring-time project | - | screenshots being collected | - |
+| `task-1-arduino-uno-first-10-projects/` | Task 1 - first ten simulation projects (report dated 10 Nov 2026) | Arduino Uno R3 | 10 (#86-#111) | Internship project report (PDF) |
+| `task-2-aries-mbedo-bug-analysis/` | Task 2 - ARIES advanced bug report & testing analysis (12-13 Nov 2026) | VEGA ARIES v3 / THEJAS32 RISC-V | 10 (#121-#151) | 30-page Bug Report, BUG-001 to BUG-012 |
+| `task-3-arduino-esp32-advanced-tasks/` | Task 3 - Advanced-Level tasks: 5 Arduino + 5 ESP32 (14-15 Nov 2026) | Arduino Uno, ESP32 | 10 (#87-#139) | 36-page Working Document + 11-page Bug Report |
+
+Each project folder has its own README with board details, components, pin-level
+circuit connections, code and available screenshots.
+
+## Provenance
+
+- Task 3 code is the run-used source reproduced from the approved Working Document
+  (its task 121 is marked reference-only there, and is labeled accordingly).
+- Tasks 1 and 2 include the official MbedO task references
+  (`github.com/tarcin00001-cloud/mbedo-docs`) that the work was built and tested
+  against; those are marked as reference material inside each code file and README.
+- Bug reports state defects and unverified items plainly; no project with open issues
+  is presented as fully working.
+
+*Prepared by Sweti Yadav, IoT & Embedded Systems Internship, Tarcin Robotics LLP.*
