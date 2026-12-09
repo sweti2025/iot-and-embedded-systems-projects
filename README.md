@@ -43,6 +43,6 @@ READMEs but the files are not yet in the folders.
 | 4 | task-4-mbedo-block-tasks-g5-g6 |
 | 5 | task-5-mbedo-g7-g8-block-code |
 | 6 | task-6-oms-weekly-tasks |
-| 7 | task-7-press-to-buzz |
+| 7 | task-7-ai-automation-oms-press-to-buzz (AI Automation task, OMS) |
 
 Copyright (c) 2026 Sweti Yadav. All rights reserved.
