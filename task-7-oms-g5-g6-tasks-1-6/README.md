@@ -1,4 +1,4 @@
-# Task 7: Omsadhana Block-Code Tasks 1 to 6, Grade 5 and Grade 6 (1 to 3 Dec 2026)
+# Task 7: OMS Block-Code Tasks 1 to 6, Grade 5 and Grade 6 (1 to 3 Dec 2026)
 
 Block-based (MbedO Flow) projects built in the MbedO simulator.
 

@@ -16,7 +16,7 @@ could not be confirmed, the READMEs say so plainly.
 | `task-4-block-1-2-3/` | Task 4 - Block 1, 2, 3: Button Press Counter, Smart Night Lamp, Weather Display (17-19 Nov 2026) | Arduino (MbedO Blocks) | 3 | Block-code report |
 | `task-5-pico-circuit-projects-2-7-17/` | Task 5 - Circuit connection testing on Raspberry Pi Pico (24 Nov 2026) | Raspberry Pi Pico | 3 (#2, #7, #17) | Pico Projects 2, 7, 17 Report |
 | `task-6-oms-fritzing-g7/` | Task 6 - OMS Fritzing circuits + block code, Grade 7 W1-W4 (26-30 Nov 2026) | Arduino (MbedO / Code Asthram, Fritzing) | 4 (G7 W1-W4) | Fritzing files, block images and sources |
-| `task-7-omsadhana-g5-g6-tasks-1-6/` | Task 7 - Omsadhana block-code tasks 1-6, Grade 5 and Grade 6 (1-3 Dec 2026) | Arduino (MbedO Flow blocks) | 6 (G5 P1-P4, G6 P2-P3) | MbedO Tasks 1-6 Report, task-wise screenshots (circuit, run, blocks) |
+| `task-7-oms-g5-g6-tasks-1-6/` | Task 7 - OMS block-code tasks 1-6, Grade 5 and Grade 6 (1-3 Dec 2026) | Arduino (MbedO Flow blocks) | 6 (G5 P1-P4, G6 P2-P3) | MbedO Tasks 1-6 Report, task-wise screenshots (circuit, run, blocks) |
 | `task-8-mbedo-block-code-g6-g7-g8/` | Task 8 - MbedO block code by grade: G6 W1-W4, then G7 W1-W4, then G8 W3 (6-8 Dec 2026) | Arduino (MbedO Flow blocks) | 9 (G6 W1-W4, G7 W1-W4, G8 W3) | MbedO Bug Report, block source files |
 | `task-9-ai-automation-oms-press-to-buzz/` | Task 9 - AI Automation task (OMS): Press to Buzz (9 Dec 2026) | MbedO Flow blocks | 1 | 4-page report, explanation video |
 
