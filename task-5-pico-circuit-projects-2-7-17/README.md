@@ -1,4 +1,4 @@
-# Task 9: Circuit Connection Testing on Raspberry Pi Pico
+# Task 5: Circuit Connection Testing on Raspberry Pi Pico (24 Nov 2026)
 
 | No. | Project |
 |---|---|

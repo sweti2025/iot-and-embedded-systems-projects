@@ -1,4 +1,4 @@
-# Task 7: AI Automation Task (OMS) - Press to Buzz
+# Task 9: AI Automation Task (OMS) - Press to Buzz
 
 A button-and-buzzer project built with MbedO Flow blocks: the buzzer sounds while the button is pressed and stops when it is released.
 

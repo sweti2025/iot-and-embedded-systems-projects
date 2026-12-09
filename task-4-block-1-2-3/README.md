@@ -1,4 +1,4 @@
-# Task 8: Block 1, 2, 3
+# Task 4: Block 1, 2, 3 (17 to 19 Nov 2026)
 
 Three block-code programs built in MbedO.
 
