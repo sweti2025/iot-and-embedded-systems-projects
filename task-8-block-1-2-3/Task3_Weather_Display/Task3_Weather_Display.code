@@ -1,0 +1,72 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ca_setup_declaration_loop" id="fMhj4?o]cn,FfU8s$_fu" x="450" y="30">
+    <statement name="MySetup">
+      <block type="ca_display_lcd_init" id="2I{:a+/yHJz?/_V@15/)">
+        <field name="I2C_ADDR">0x27</field>
+      </block>
+    </statement>
+    <statement name="MyLoop">
+      <block type="ca_display_lcd_print" id="NBsc:S#^494T]d.:2SG:">
+        <field name="COL">0</field>
+        <field name="ROW">0</field>
+        <value name="TEXT">
+          <shadow type="text" id="|$s|lY8y`+nZ+W=mIe}S">
+            <field name="TEXT">Temp C: </field>
+          </shadow>
+        </value>
+        <next>
+          <block type="ca_display_lcd_print" id="uTd(-ISj1df.rbpm^n%K">
+            <field name="COL">8</field>
+            <field name="ROW">0</field>
+            <value name="TEXT">
+              <shadow type="text" id="xac;wVyeK[OD!.uwgl4p">
+                <field name="TEXT">Hello MbedO!</field>
+              </shadow>
+              <block type="ca_sensor_dht" id="K56Ucwd]1hM{^URX}},s">
+                <field name="DHT_TYPE">DHT11</field>
+                <field name="PIN">2</field>
+                <field name="METRIC">TEMP</field>
+              </block>
+            </value>
+            <next>
+              <block type="ca_display_lcd_print" id="YWSnE_QK0uRPUux+lQ(z">
+                <field name="COL">0</field>
+                <field name="ROW">1</field>
+                <value name="TEXT">
+                  <shadow type="text" id="(pF)gNvvMZOKx7zpwZ!O">
+                    <field name="TEXT">Hum %: </field>
+                  </shadow>
+                </value>
+                <next>
+                  <block type="ca_display_lcd_print" id="al/~7oWu{|o9eTw/7m#c">
+                    <field name="COL">8</field>
+                    <field name="ROW">1</field>
+                    <value name="TEXT">
+                      <shadow type="text" id=",O#N*P_DUc=j@5:OM_=v">
+                        <field name="TEXT">Hello MbedO!</field>
+                      </shadow>
+                      <block type="ca_sensor_dht" id="cN:~JzW)v3(Em=H8t5}g">
+                        <field name="DHT_TYPE">DHT11</field>
+                        <field name="PIN">2</field>
+                        <field name="METRIC">HUMIDITY</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="ca_delay" id="gM_{uO:`(YhrJ|gU{gi.">
+                        <value name="MILLISECONDS">
+                          <shadow type="math_number" id="[rwz-kHdt4$QQN3Qq~|T">
+                            <field name="NUM">3000</field>
+                          </shadow>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

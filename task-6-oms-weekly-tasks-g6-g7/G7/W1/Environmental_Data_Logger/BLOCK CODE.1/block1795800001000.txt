@@ -1,0 +1,189 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <toolbox>toolbox_arduino_all</toolbox>
+  <block type="base_setup_loop" id="Q@A/lf]K,TS-8V0L$dEB" x="20" y="20">
+    <statement name="DO">
+      <block type="serial_init8866" id="%U.;L6vSn9AkWcHhIo.s">
+        <field name="pin">0</field>
+        <field name="SPEED">115200</field>
+        <next>
+          <block type="serial_write_ln" id="N((%uLKIYHvUi9F5f]9[">
+            <value name="CONTENT">
+              <block type="text" id="_8|:S0-(HpltxPqECR$W">
+                <field name="TEXT">MQ2,MQ135,Temperature,Humidity,Flame</field>
+              </block>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="LOOP">
+      <block type="variables_set_init" id="19LY%sn8VPEbi4n:.F;P">
+        <field name="VAR">mq2Value</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="inout_analog_read_esp" id="9iM%cE_9Z]`#9LY86VO!">
+            <value name="PIN">
+              <block type="math_number" id="g:B#AEOKyJ.m!a9.~srD">
+                <field name="NUM">34</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="S`.dMphIv8O)?J=C#Be^">
+            <field name="VAR">mq135Value</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="inout_analog_read_esp" id="mLfjd+i#+36.//~1/rkX">
+                <value name="PIN">
+                  <block type="math_number" id=")HujD*C_pN,r.8e(jBxC">
+                    <field name="NUM">35</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id=":7Hrn6_L$yw:fIy7-ZP*">
+                <field name="VAR">temperature</field>
+                <field name="VARIABLE_SETTYPE_TYPE">DECIMAL</field>
+                <value name="VALUE">
+                  <block type="dht_sensor11" id="r8~TwJY5.zT:}lEJ0w?7">
+                    <field name="OUTPUT_TYPE">0</field>
+                    <field name="OUTPUT_VALUE">0</field>
+                    <value name="PIN_DHT">
+                      <block type="math_number" id="S`Bfp=)kdJMRtI1UcOM)">
+                        <field name="NUM">4</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="`xAucx?,0.K$Y9MOHbK5">
+                    <field name="VAR">humidity</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">DECIMAL</field>
+                    <value name="VALUE">
+                      <block type="dht_sensor11" id="-tN2})0Y1/{H|/C`V,W7">
+                        <field name="OUTPUT_TYPE">0</field>
+                        <field name="OUTPUT_VALUE">1</field>
+                        <value name="PIN_DHT">
+                          <block type="math_number" id="~]6Av~bF%yr0OK{1_JH^">
+                            <field name="NUM">4</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set_init" id="Z}QtM)(I6WwDkW?b?/6f">
+                        <field name="VAR">flameValue</field>
+                        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                        <value name="VALUE">
+                          <block type="digital_read" id="VsBtRK{QpcP|1/=zXRdr">
+                            <value name="PIN">
+                              <block type="math_number" id="-IMY1ZlgKJN{VKqSr#Q+">
+                                <field name="NUM">5</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="serial_write_new" id="W2}Y2WY1Mnr[RHAkh/m(">
+                            <value name="CONTENT">
+                              <block type="variables_get" id="RzG!N_RkPy1ZaCFTle)O">
+                                <field name="VAR">mq2Value</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="serial_write_new" id="A+-@g|s%sDC]_H)+#eq!">
+                                <value name="CONTENT">
+                                  <block type="text" id="que/#2N@ba,M.cS67RQ1">
+                                    <field name="TEXT">,</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="serial_write_new" id="12?ppl}X_2/zkYnt9|%/">
+                                    <value name="CONTENT">
+                                      <block type="variables_get" id="V=x+}p)6un8*2LYeB@j`">
+                                        <field name="VAR">mq135Value</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="serial_write_new" id=",eTWL;)YBfq[qG#{wK3~">
+                                        <value name="CONTENT">
+                                          <block type="text" id="tbV|`SEp^;}7|qI,(^:r">
+                                            <field name="TEXT">,</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="serial_write_new" id="35RbwwhuUM$*B%yOV{*1">
+                                            <value name="CONTENT">
+                                              <block type="variables_get" id="_BY?8P0`r|grvmO-C-f=">
+                                                <field name="VAR">temperature</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="serial_write_new" id="w(stA/4~djmDBvTbzm;U">
+                                                <value name="CONTENT">
+                                                  <block type="text" id="T0J,i!jO7`=t9+5AL=%s">
+                                                    <field name="TEXT">,</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="serial_write_new" id="o8;(uh]Z{A0uu5w2xcyH">
+                                                    <value name="CONTENT">
+                                                      <block type="variables_get" id="d{.Hmf_{oS:X7F)WO^jJ">
+                                                        <field name="VAR">humidity</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="serial_write_new" id="TVXTDU8j$zyF9FQ}6Io7">
+                                                        <value name="CONTENT">
+                                                          <block type="text" id="iRp=KX=a/+P@+ca+O6#j">
+                                                            <field name="TEXT">,</field>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="serial_write_ln" id="Y24zG+(a?5yfcq;s.Cr`">
+                                                            <value name="CONTENT">
+                                                              <block type="variables_get" id="}biC!PCxG;nO^LZ.J7fF">
+                                                                <field name="VAR">flameValue</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="base_delay" id="H;iKQP$o[%7%-}n,UVcu">
+                                                                <field name="unite">m</field>
+                                                                <value name="DELAY_TIME">
+                                                                  <block type="math_number" id="q5D6^!VN$Nrayud,vGM}">
+                                                                    <field name="NUM">3000</field>
+                                                                  </block>
+                                                                </value>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>

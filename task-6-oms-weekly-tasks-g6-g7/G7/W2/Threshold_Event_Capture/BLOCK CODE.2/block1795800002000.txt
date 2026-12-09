@@ -1,0 +1,180 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <toolbox>toolbox_arduino_all</toolbox>
+  <block type="base_setup_loop" id="2=RmTRN^;+riQX52UntW" x="20" y="20">
+    <statement name="DO">
+      <block type="serial_init8866" id="|S-7$,K8kWYTFSB[xUG9">
+        <field name="pin">0</field>
+        <field name="SPEED">9600</field>
+      </block>
+    </statement>
+    <statement name="LOOP">
+      <block type="variables_set_init" id=")nr:V=1M$6jyyk+|0ITf">
+        <field name="VAR">mq135</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="inout_analog_read" id="Y[0d^k7$0p]+7{jyi}fx">
+            <field name="broche">A0</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="odV42|%DnX1~Xy_SmXdR">
+            <field name="VAR">flame</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="digital_read" id="*N7,|T7l!^3PT)j$mXna">
+                <value name="PIN">
+                  <block type="math_number" id="IP]|y)nU8:};*MUSbH^I">
+                    <field name="NUM">2</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="j+;Y[c29$,NB!b7P6i)[">
+                <field name="VAR">sound</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="digital_read" id="4Rk]P4(`dw0mrwx?lmUh">
+                    <value name="PIN">
+                      <block type="math_number" id="!H]Vr|+T4_1x(_U|]{?0">
+                        <field name="NUM">4</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="nbt$e#n#|?*DBwO2DMqV">
+                    <field name="VAR">temp</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">DECIMAL</field>
+                    <value name="VALUE">
+                      <block type="dht_sensor" id="-47r_!BILU%xGY!yg`fD">
+                        <field name="OUTPUT_TYPE">0</field>
+                        <field name="OUTPUT_VALUE">0</field>
+                        <value name="PIN_DHT">
+                          <block type="math_number" id=",aWP(|:1].l{)-zJK24L">
+                            <field name="NUM">3</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="xQ5^VLoC`oOw#=|QkBCI">
+                        <mutation elseif="3"></mutation>
+                        <value name="IF0">
+                          <block type="logic_compare_log" id="$2r@niTI+A/b%E2:$Xzd">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="MAA@1|hqp=%~e/F:jVqi">
+                                <field name="VAR">flame</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_hilov" id="~[[5Gr#j,u9.TxcD%alB">
+                                <field name="SPEED1">LOW</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="serial_write_ln" id="rMOBZR^2gsb0QBMCx##D">
+                            <value name="CONTENT">
+                              <block type="text" id="y)BVWl/Ud9pP+-aEPCy6">
+                                <field name="TEXT">EVENT: FIRE DETECTED (Flame Sensor)</field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                        <value name="IF1">
+                          <block type="logic_compare_log" id="i65OD3L`:l#v+-CzkFK_">
+                            <field name="OP">GT</field>
+                            <value name="A">
+                              <block type="variables_get" id="4MCk8~3B2_@1C~z;35Mj">
+                                <field name="VAR">mq135</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="QQ$%J!?fUn$-=^oF/$2]">
+                                <field name="NUM">400</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO1">
+                          <block type="serial_write_ln" id="@Rjhn?j:}pvD+J8ZG2(L">
+                            <value name="CONTENT">
+                              <block type="text" id="F]~R)IzTW0f7^))Qn[t$">
+                                <field name="TEXT">EVENT: AIR POLLUTION DETECTED (MQ-135)</field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                        <value name="IF2">
+                          <block type="logic_compare_log" id="QRSB%8S9E@{d0C:|05@i">
+                            <field name="OP">GT</field>
+                            <value name="A">
+                              <block type="variables_get" id="D+Fnmc`2:ivw[dZ7ZS3Z">
+                                <field name="VAR">temp</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="math_number" id="U|1/Ja|+%MaW@;mNM6zn">
+                                <field name="NUM">35</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO2">
+                          <block type="serial_write_ln" id=")}9vioiM~1+DZ[pe~8A[">
+                            <value name="CONTENT">
+                              <block type="text" id="s?set[qKg-u)}+io)+0P">
+                                <field name="TEXT">EVENT: HIGH TEMPERATURE (DHT11)</field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                        <value name="IF3">
+                          <block type="logic_compare_log" id="N1]pWaQl3wIwM%e8Eld(">
+                            <field name="OP">EQ</field>
+                            <value name="A">
+                              <block type="variables_get" id="ie^An.xjF.Kj,pg)_`7Q">
+                                <field name="VAR">sound</field>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_hilov" id="V/Sa#8+p^+WSUW-UFQ]i">
+                                <field name="SPEED1">HIGH</field>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO3">
+                          <block type="serial_write_ln" id="9{2E,VnIFMN;{VUV~lQ{">
+                            <value name="CONTENT">
+                              <block type="text" id="/UJHibTH#g/}]bH#Q`Ui">
+                                <field name="TEXT">EVENT: SOUND DETECTED (Sound Sensor)</field>
+                              </block>
+                            </value>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="base_delay" id="g@sE4jGwuT=hh`2Tl*_c">
+                            <field name="unite">m</field>
+                            <value name="DELAY_TIME">
+                              <block type="math_number" id="MV,xV7~QS(.=Au/PGLRs">
+                                <field name="NUM">1000</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

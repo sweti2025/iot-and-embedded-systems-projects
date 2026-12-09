@@ -1,0 +1,289 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <toolbox>toolbox_arduino_all</toolbox>
+  <block type="base_setup_loop" id="yJ2R,|gOvooi8+5lVonh" x="20" y="20">
+    <statement name="DO">
+      <block type="serial_init8866" id="zM#-A{z1EFHrN9Z_![.^">
+        <field name="pin">0</field>
+        <field name="SPEED">9600</field>
+      </block>
+    </statement>
+    <statement name="LOOP">
+      <block type="variables_set_init" id="0/N4;@DSCpPgM-IX_P(K">
+        <field name="VAR">flame</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="digital_read" id="b1exz|]b6B[7Mw5,aj;.">
+            <value name="PIN">
+              <block type="math_number" id="MD@$}^:X:_cjjp*Y5,DL">
+                <field name="NUM">2</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="l4tw3=yf3lpy,dB0D0Y]">
+            <field name="VAR">sound</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="digital_read" id="~f!{*B*.^(^tYv!Gz}Da">
+                <value name="PIN">
+                  <block type="math_number" id="P-xL9k[v?m8CT|ho=(YK">
+                    <field name="NUM">4</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="0ywY?|nFkb@BvmQaEHk5">
+                <field name="VAR">mq135</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="inout_analog_read" id="vmyn`[VMjcKPdV)Q8Csc">
+                    <field name="broche">A1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="=sR#jmL7iWaS}7H{.bq9">
+                    <field name="VAR">temp</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">DECIMAL</field>
+                    <value name="VALUE">
+                      <block type="dht_sensor" id="Fil/z8bCj1v!6YOjuZqh">
+                        <field name="OUTPUT_TYPE">0</field>
+                        <field name="OUTPUT_VALUE">0</field>
+                        <value name="PIN_DHT">
+                          <block type="math_number" id="wRZCW4zI%=A*}oEC*!aT">
+                            <field name="NUM">3</field>
+                          </block>
+                        </value>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="digital_write_highlow" id="c3$dVr!V}-k%z$fI!=[%">
+                        <field name="STATE">LOW</field>
+                        <value name="PIN">
+                          <block type="math_number" id="zuhYK@?:fc9.H!R|PLZj">
+                            <field name="NUM">9</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="digital_write_highlow" id="#6L~.3rjf!1ksAtYGMdL">
+                            <field name="STATE">LOW</field>
+                            <value name="PIN">
+                              <block type="math_number" id="z%WBwI+jSD7vTa[_MN[^">
+                                <field name="NUM">10</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="digital_write_highlow" id="#l:.u9#O:e^XBoPXtn.0">
+                                <field name="STATE">LOW</field>
+                                <value name="PIN">
+                                  <block type="math_number" id="{Eh~qS39Klo/o)G@ovt+">
+                                    <field name="NUM">11</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="digital_write_highlow" id="Z}c0t%/nQTA-AbxS8~:~">
+                                    <field name="STATE">LOW</field>
+                                    <value name="PIN">
+                                      <block type="math_number" id="n@WZ#35p,G2NFs8|@hyr">
+                                        <field name="NUM">8</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="lT_QdKf`d][xj]cLUaWn">
+                                        <mutation elseif="3" else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare_log" id="3B+2mzil)KPW,88Ugnz_">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="hG~;YueMT$!qE)U]J~x^">
+                                                <field name="VAR">flame</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="logic_hilov" id="}[V_K#IqSXln5}aOuSXw">
+                                                <field name="SPEED1">LOW</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="digital_write_highlow" id="mxE=`[@D_U,];v3ehk4b">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="math_number" id="I|7i$}B$np.D?|2)8A5~">
+                                                <field name="NUM">9</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="digital_write_highlow" id="leeevUJr]`OC=x3y~eh5">
+                                                <field name="STATE">HIGH</field>
+                                                <value name="PIN">
+                                                  <block type="math_number" id=",zpatM7@U8t]0OzT%gG#">
+                                                    <field name="NUM">8</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="serial_write_ln" id="pDvI?1nnWmFbD9uLLE-]">
+                                                    <value name="CONTENT">
+                                                      <block type="text" id="fc14~![||J}A3Ocz+y8]">
+                                                        <field name="TEXT">FIRE DETECTED!</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <value name="IF1">
+                                          <block type="logic_compare_log" id="u_%O)E`UTrw(!`B6p,05">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="L(NV}Mj7;i(4P0lBF3uY">
+                                                <field name="VAR">mq135</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="+s//z5/}cP4VKC:~~ah[">
+                                                <field name="NUM">400</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO1">
+                                          <block type="digital_write_highlow" id="!lQ#9PBz(PdzaQ`7pGdr">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="math_number" id="2`Cyd``aL-p4P;CQC]fn">
+                                                <field name="NUM">10</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="digital_write_highlow" id="?/`|^k[a8fDZddVbfg=2">
+                                                <field name="STATE">HIGH</field>
+                                                <value name="PIN">
+                                                  <block type="math_number" id="6[#Y_UU:c4=waJ7SNt=@">
+                                                    <field name="NUM">8</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="serial_write_ln" id="4w?i7H!;qz?NA5X-TZKA">
+                                                    <value name="CONTENT">
+                                                      <block type="text" id="6upvUKIYRk=yM;I3Ixx{">
+                                                        <field name="TEXT">AIR POLLUTION DETECTED!</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <value name="IF2">
+                                          <block type="logic_compare_log" id="gJO,GSk8h?Qwv,VZ}EV(">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="ynoe?{A5*Lvp{5SXa8-+">
+                                                <field name="VAR">temp</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="rd1165.nj2VQf(9{xb2[">
+                                                <field name="NUM">35</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO2">
+                                          <block type="digital_write_highlow" id="E8Vx],2X52V!L.NMcq6(">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="math_number" id="%u0g26.,nmQ)d0Q*u:II">
+                                                <field name="NUM">10</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="serial_write_ln" id=")_znQO0bSas[b3uc|#/4">
+                                                <value name="CONTENT">
+                                                  <block type="text" id="gCLP4F=`/ULOn9;m(XL(">
+                                                    <field name="TEXT">HIGH TEMPERATURE!</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <value name="IF3">
+                                          <block type="logic_compare_log" id="ig1k$d=}:,9:kg1PtfF-">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="saq8qOLnfG*g;]@wHIh/">
+                                                <field name="VAR">sound</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="logic_hilov" id="0nvOyW]H[bl``z7vKf%2">
+                                                <field name="SPEED1">HIGH</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO3">
+                                          <block type="digital_write_highlow" id="(2cG-i=F3p4V1($fU*Ti">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="math_number" id="ZP5^W/]s5AZ)4%e:p;Ot">
+                                                <field name="NUM">11</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="serial_write_ln" id="Sq*G[9HWj~8[71wd[wxR">
+                                                <value name="CONTENT">
+                                                  <block type="text" id="@{mcWj(;Rg?lh)j?b?y%">
+                                                    <field name="TEXT">SOUND DETECTED!</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="serial_write_ln" id="lBJ^iIrs$S(r8jwRE]V%">
+                                            <value name="CONTENT">
+                                              <block type="text" id="kxvf@w5jo!4SOXZ(`J=j">
+                                                <field name="TEXT">SYSTEM NORMAL</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="base_delay" id="@Zof`o.LYu=,~%xn}Xp(">
+                                            <field name="unite">m</field>
+                                            <value name="DELAY_TIME">
+                                              <block type="math_number" id="2eN$ApegfJWl=Gt%.gb;">
+                                                <field name="NUM">1000</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

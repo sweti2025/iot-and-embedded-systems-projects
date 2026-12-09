@@ -1,0 +1,53 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <block type="ca_setup_declaration_loop" id="4zsDsa*?wj]|vlei0uk1" x="470" y="30">
+    <statement name="MyLoop">
+      <block type="controls_if" id="749l]k368Uey5/tq:.R#">
+        <mutation else="1"></mutation>
+        <value name="IF0">
+          <block type="logic_compare" id="k6m.=@7M+$=S`aL{/,4~">
+            <field name="OP">LT</field>
+            <value name="A">
+              <block type="ca_analog_read" id="L_d}-yoUuw96rShTD%dd">
+                <field name="PIN">A0</field>
+              </block>
+            </value>
+            <value name="B">
+              <block type="math_number" id="_ansbP[Uk!mS.7{0Vx81">
+                <field name="NUM">500</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <statement name="DO0">
+          <block type="digital_write_highlow" id="AlEj`}b?hb]0HyVAJ/Ww">
+            <field name="STATE">HIGH</field>
+            <value name="PIN">
+              <shadow type="math_number" id="HquGf:G1]]z8{E2L+@i+">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <statement name="ELSE">
+          <block type="digital_write_highlow" id="Z!nE-]Z:x?1F*!2LMVGo">
+            <field name="STATE">LOW</field>
+            <value name="PIN">
+              <shadow type="math_number" id="ya+Z5C{93*sCy1lj=4C]">
+                <field name="NUM">13</field>
+              </shadow>
+            </value>
+          </block>
+        </statement>
+        <next>
+          <block type="ca_delay" id="*jpH:.,.h@IE74|U[AnL">
+            <value name="MILLISECONDS">
+              <shadow type="math_number" id=",I6v9F3VP3gV$YL36a@W">
+                <field name="NUM">100</field>
+              </shadow>
+            </value>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

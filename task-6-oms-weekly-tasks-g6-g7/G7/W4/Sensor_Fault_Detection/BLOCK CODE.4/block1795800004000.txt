@@ -1,0 +1,1238 @@
+<xml xmlns="http://www.w3.org/1999/xhtml">
+  <toolbox>toolbox_arduino_all</toolbox>
+  <block type="base_define" id="*KQMVj|D0ge.;DbHb_FO" x="20" y="20">
+    <statement name="DO">
+      <block type="variables_set_init" id="-)#DFPDSKszu4F~K6w~+">
+        <field name="VAR">ldrValue</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="math_number" id="@~-Z`BT(c:GjiibCXne?">
+            <field name="NUM">0</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="=M-,-e-UTGACiS.S%v=g">
+            <field name="VAR">soundValue</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="math_number" id="[XcvcZKE|$xo8iqam})K">
+                <field name="NUM">0</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="Z%ZPb-POb1+PObbd~q7V">
+                <field name="VAR">tempValue</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="math_number" id=":uaPhA:?k~-E?G=~C7)d">
+                    <field name="NUM">0</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="a}:LnG{H8TnpU#U#Y04v">
+                    <field name="VAR">ldrStartTime</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="6J06%^.)6+jVGHE52ZcY">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set_init" id="ZonS]GehvKkN1|u{.:eB">
+                        <field name="VAR">soundStartTime</field>
+                        <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="c*~3h8NE0GrH7z(V}CXf">
+                            <field name="NUM">0</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set_init" id="nK[_hT7+O=pfI={=rQmO">
+                            <field name="VAR">tempStartTime</field>
+                            <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="f:=HW#4Xs/KV/MO#G8[@">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set_init" id="?C^I.Q?ZBW%s`k/*Mipc">
+                                <field name="VAR">ldrBlinkTime</field>
+                                <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="*LhV}F%vciqa?O[Doa4n">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="variables_set_init" id="gBOb~`6W/Ps:,)E_]f:F">
+                                    <field name="VAR">soundBlinkTime</field>
+                                    <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                    <value name="VALUE">
+                                      <block type="math_number" id="_=6m_55ma6,;h(]_Bg5r">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="variables_set_init" id="]N(](}r0mo85wmZTo_jk">
+                                        <field name="VAR">tempBlinkTime</field>
+                                        <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                        <value name="VALUE">
+                                          <block type="math_number" id="0h?6`W7T(JY43]qnoWcg">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="variables_set_init" id="]qPaQF^^=?87t35)rq`h">
+                                            <field name="VAR">ldrFault</field>
+                                            <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                            <value name="VALUE">
+                                              <block type="logic_hilov" id="6W(jJ!C#Kf%zNUb?vn6|">
+                                                <field name="SPEED1">LOW</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="variables_set_init" id="8|eGO3r?5^rH%($CMm{j">
+                                                <field name="VAR">soundFault</field>
+                                                <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                                <value name="VALUE">
+                                                  <block type="logic_hilov" id="XYF3dB|uzrzp=n@#)`b*">
+                                                    <field name="SPEED1">LOW</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="variables_set_init" id="9C3)=H0M3gLRGK^2NKMa">
+                                                    <field name="VAR">tempFault</field>
+                                                    <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_hilov" id="H;)zuB^kK,6^Jk%I.^Bo">
+                                                        <field name="SPEED1">LOW</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="variables_set_init" id="mNTf=F/?i}BH8;ajXZFl">
+                                                        <field name="VAR">ldrLedState</field>
+                                                        <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                                        <value name="VALUE">
+                                                          <block type="logic_hilov" id="cnGzbmmB6.6-nP,3M!4:">
+                                                            <field name="SPEED1">LOW</field>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="variables_set_init" id="E6=]Jb7hOtZ~+*Cn]~l@">
+                                                            <field name="VAR">soundLedState</field>
+                                                            <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                                            <value name="VALUE">
+                                                              <block type="logic_hilov" id="MXGd1Q95mYkJLZ4.$sW(">
+                                                                <field name="SPEED1">LOW</field>
+                                                              </block>
+                                                            </value>
+                                                            <next>
+                                                              <block type="variables_set_init" id="*!n*JXKO^Gw,NzW*ZbG~">
+                                                                <field name="VAR">tempLedState</field>
+                                                                <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                                                <value name="VALUE">
+                                                                  <block type="logic_hilov" id="k*JQEgNsbyW[5Ce4?,dV">
+                                                                    <field name="SPEED1">LOW</field>
+                                                                  </block>
+                                                                </value>
+                                                                <next>
+                                                                  <block type="variables_set_init" id="|-U/)~5]{uv,Sx}:.XB|">
+                                                                    <field name="VAR">currentTime</field>
+                                                                    <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                                                    <value name="VALUE">
+                                                                      <block type="math_number" id="dGkO:if)h?g~14`IE5y$">
+                                                                        <field name="NUM">0</field>
+                                                                      </block>
+                                                                    </value>
+                                                                    <next>
+                                                                      <block type="variables_set_init" id="|t1lin7ozT%EH-H|2d~Y">
+                                                                        <field name="VAR">faultDelay</field>
+                                                                        <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                                                        <value name="VALUE">
+                                                                          <block type="math_number" id="v-Bi0jwiB/#o^8F3{Czo">
+                                                                            <field name="NUM">10000</field>
+                                                                          </block>
+                                                                        </value>
+                                                                        <next>
+                                                                          <block type="variables_set_init" id="^9vF)TK_qSaz+L?wCA8l">
+                                                                            <field name="VAR">blinkDelay</field>
+                                                                            <field name="VARIABLE_SETTYPE_TYPE">LARGE_NUMBER</field>
+                                                                            <value name="VALUE">
+                                                                              <block type="math_number" id="(jLE#]+pQ[T,QhtEMW4x">
+                                                                                <field name="NUM">500</field>
+                                                                              </block>
+                                                                            </value>
+                                                                          </block>
+                                                                        </next>
+                                                                      </block>
+                                                                    </next>
+                                                                  </block>
+                                                                </next>
+                                                              </block>
+                                                            </next>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+  <block type="base_setup_loop" id="^viTLmA1uL)#VEO$+-MP" x="500" y="20">
+    <statement name="DO">
+      <block type="serial_init8866" id="#V=:fo~2N9PNXj3Rb;hD">
+        <field name="pin">0</field>
+        <field name="SPEED">9600</field>
+        <next>
+          <block type="digital_write_highlow" id="3d31;jV:$?=mS:JZP{1R">
+            <field name="STATE">LOW</field>
+            <value name="PIN">
+              <block type="math_number" id="Sj}rcO-6b$YzA:i9T[qd">
+                <field name="NUM">8</field>
+              </block>
+            </value>
+            <next>
+              <block type="digital_write_highlow" id="0H}`W7Hj)G8f=}_~]B:L">
+                <field name="STATE">LOW</field>
+                <value name="PIN">
+                  <block type="math_number" id="[K*=MdsE1ae`Ux79Bf4f">
+                    <field name="NUM">9</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="digital_write_highlow" id="2u!WN(;MLfZv$weAy}wB">
+                    <field name="STATE">LOW</field>
+                    <value name="PIN">
+                      <block type="math_number" id="ozS7|58Fb7B4YS$/@O~0">
+                        <field name="NUM">10</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="serial_write_ln" id="rgIjk097?yA|yZ]/f`Ym">
+                        <value name="CONTENT">
+                          <block type="text" id="sCt)UIY7NKy@znHlA~.3">
+                            <field name="TEXT">SafeGuard System Started</field>
+                          </block>
+                        </value>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="LOOP">
+      <block type="variables_set" id="[38dl6%O_8be{K|BU{2E">
+        <field name="VAR">currentTime</field>
+        <value name="VALUE">
+          <block type="millis" id="crkcw7O*|%1W$@a{]Atu">
+            <field name="unite">m</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set" id="3*CiZ|([X;Z%}J3AC#4}">
+            <field name="VAR">ldrValue</field>
+            <value name="VALUE">
+              <block type="inout_analog_read" id="eoXKta{F#Pb^}l3L$/=K">
+                <field name="broche">A0</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set" id="*n?S(BT1s`a(?c~*1?mS">
+                <field name="VAR">soundValue</field>
+                <value name="VALUE">
+                  <block type="inout_analog_read" id=")B|CNR$ci-;:@5p]O5`?">
+                    <field name="broche">A1</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set" id="BU)0N`SQz:y8LSPSlEkk">
+                    <field name="VAR">tempValue</field>
+                    <value name="VALUE">
+                      <block type="inout_analog_read" id="sk[UT74(z$8M5]8[4S`0">
+                        <field name="broche">A2</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="controls_if" id="5B^rBsJP3%vZimHCzK)d">
+                        <mutation else="1"></mutation>
+                        <value name="IF0">
+                          <block type="logic_operation" id=",ykcqS4Ix$xX.b7[!2xd">
+                            <field name="OP">or2</field>
+                            <value name="A">
+                              <block type="logic_compare_log" id="nO:T+cFW#|y9.@z^8Hqm">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="Y,|-xZ6,ma2Wvf-;@x2d">
+                                    <field name="VAR">ldrValue</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="SXG$x;A(l/7FsFU^Jp~g">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <value name="B">
+                              <block type="logic_compare_log" id="VCg?fR6OBH@Xk6LXUl[i">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="[450jFiJbJbm0$Km0_Q@">
+                                    <field name="VAR">ldrValue</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="jD6uSFGNs0%7B5aS~5q4">
+                                    <field name="NUM">1023</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                          </block>
+                        </value>
+                        <statement name="DO0">
+                          <block type="controls_if" id="ypJsSz%%l/N5=.Ti)gjI">
+                            <value name="IF0">
+                              <block type="logic_compare_log" id="BT|6{9M^XQPR1oL;RXX#">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="l%:q:-za%ShZNxQf4Sq%">
+                                    <field name="VAR">ldrStartTime</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="math_number" id="!U!^)ER:-h|1-GI~Qsyk">
+                                    <field name="NUM">0</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="variables_set" id="Smegf{[|vL?RhuI!5+Fq">
+                                <field name="VAR">ldrStartTime</field>
+                                <value name="VALUE">
+                                  <block type="variables_get" id="ncy[Ud88sgI8s?,`mJ04">
+                                    <field name="VAR">currentTime</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_if" id="$AsXi`c`nt1]@#:BG.DL">
+                                <value name="IF0">
+                                  <block type="logic_compare_log" id="yFlP;%~?mr7xRB,NB@nR">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="math_arithmetic" id="g!/)zgXW-IV@1qi`=DEU">
+                                        <field name="OP">MINUS</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="Dne!xCVa+s8n6LC`7Z:q">
+                                            <field name="VAR">currentTime</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="variables_get" id="8.G`B57bhJkbb`85Xw|D">
+                                            <field name="VAR">ldrStartTime</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="ea_EBhq}EzmKJ)$Rghz5">
+                                        <field name="VAR">faultDelay</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="controls_if" id="O_m4mTOwmF6]53jzkjTk">
+                                    <value name="IF0">
+                                      <block type="logic_compare_log" id="Wm.2m:ttO*We@RqA-)=i">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="x{i#/bGZ$#lsl6*J6W*l">
+                                            <field name="VAR">ldrFault</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="logic_hilov" id="!,vlu=v21-:Y}wz[{#v=">
+                                            <field name="SPEED1">LOW</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="variables_set" id="L3eWQ?|nH0WC%v$us^C`">
+                                        <field name="VAR">ldrFault</field>
+                                        <value name="VALUE">
+                                          <block type="logic_hilov" id="v]HE)RG7,d3$k+%;hhHC">
+                                            <field name="SPEED1">HIGH</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="serial_write_ln" id=",l{M8Q8z;9UMetXs%$(V">
+                                            <value name="CONTENT">
+                                              <block type="text" id="d)KOk42/^(#:n5@P@[W(">
+                                                <field name="TEXT">SENSOR FAULT: LDR</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                  </block>
+                                </statement>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <statement name="ELSE">
+                          <block type="variables_set" id="p;SzTFnsj;x[,(6wzB@X">
+                            <field name="VAR">ldrStartTime</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="`QRh)jSyoO|L0auv4FS)">
+                                <field name="NUM">0</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="controls_if" id=".X.euAZYXIqk-kwLd{]f">
+                                <value name="IF0">
+                                  <block type="logic_compare_log" id="wBAVN{|P7x^W01Wd#3T2">
+                                    <field name="OP">EQ</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="6}-6RD#D[.Q{(ho,!q~7">
+                                        <field name="VAR">ldrFault</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_hilov" id=")PdmAX}p!FLptt3)AAUd">
+                                        <field name="SPEED1">HIGH</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="variables_set" id="[[cG$428GfxpN$s|w;M/">
+                                    <field name="VAR">ldrFault</field>
+                                    <value name="VALUE">
+                                      <block type="logic_hilov" id="-kh5*]5+n|Slr*~C(*ta">
+                                        <field name="SPEED1">LOW</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="serial_write_ln" id="!w?^nkZq#IbiZO*6fmVO">
+                                        <value name="CONTENT">
+                                          <block type="text" id="f)Lwjb_{(kY{BZ~{(4Ao">
+                                            <field name="TEXT">LDR SENSOR RECOVERED</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="variables_set" id="yRhMrC0wr9qgZ{PjG0A?">
+                                    <field name="VAR">ldrLedState</field>
+                                    <value name="VALUE">
+                                      <block type="logic_hilov" id=")$9JL+-w*ex10dN7;aB:">
+                                        <field name="SPEED1">LOW</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="digital_write_highlow" id="z)e5UGnkzoeGh[NvG1~,">
+                                        <field name="STATE">LOW</field>
+                                        <value name="PIN">
+                                          <block type="math_number" id="=KmZS8p4RNnQ;dwtD.RW">
+                                            <field name="NUM">8</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </statement>
+                        <next>
+                          <block type="controls_if" id="7_|S=3}t84K1=c*XA[I9">
+                            <value name="IF0">
+                              <block type="logic_compare_log" id="}gGI{`*GGArVz]kMsO^x">
+                                <field name="OP">EQ</field>
+                                <value name="A">
+                                  <block type="variables_get" id="f6m`}KeRII8BmJ;z$1jL">
+                                    <field name="VAR">ldrFault</field>
+                                  </block>
+                                </value>
+                                <value name="B">
+                                  <block type="logic_hilov" id="v/A(~OOcNgss*a[sj|k,">
+                                    <field name="SPEED1">HIGH</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </value>
+                            <statement name="DO0">
+                              <block type="controls_if" id="/po)}[^M+L5%gVyw22!{">
+                                <value name="IF0">
+                                  <block type="logic_compare_log" id="y2Y$JFGg*}]}Q~6W-Tt7">
+                                    <field name="OP">GTE</field>
+                                    <value name="A">
+                                      <block type="math_arithmetic" id="$V}a;aS^,-D23_SPwYyk">
+                                        <field name="OP">MINUS</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="X-YprGVeI-zs_v|gavJU">
+                                            <field name="VAR">currentTime</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="variables_get" id="buTkf|U8S/oWIxkHko[`">
+                                            <field name="VAR">ldrBlinkTime</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="variables_get" id="KTG9r2^1%+jfj,]~)8Se">
+                                        <field name="VAR">blinkDelay</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="variables_set" id="OgMA`sx%HjGvuva|dYHn">
+                                    <field name="VAR">ldrBlinkTime</field>
+                                    <value name="VALUE">
+                                      <block type="variables_get" id="g!9{;%W{li,@62I_?!Mc">
+                                        <field name="VAR">currentTime</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="6[EyzX+SWg`5;7slp[1q">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_compare_log" id="NVcP:pwV5D`PvLZa.Hjx">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="Qa3RWKZX6?ZKN9!zo$Zu">
+                                                <field name="VAR">ldrLedState</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="logic_hilov" id="F4$2mJni~)oZA;T4ZVJB">
+                                                <field name="SPEED1">HIGH</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="variables_set" id="@xOy57`@k_78s,+hG6MG">
+                                            <field name="VAR">ldrLedState</field>
+                                            <value name="VALUE">
+                                              <block type="logic_hilov" id=")=!r1j:!G:v{cTWmRj~T">
+                                                <field name="SPEED1">LOW</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="variables_set" id="o6am}/HSIHAK#9YWx^93">
+                                            <field name="VAR">ldrLedState</field>
+                                            <value name="VALUE">
+                                              <block type="logic_hilov" id="D0N}^+@YCj-Lss=hL_8(">
+                                                <field name="SPEED1">HIGH</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="inout_digital_write" id="Juj9}I-I{yYa4aE1yJ,q">
+                                            <value name="PIN">
+                                              <block type="math_number" id=")jws(Dal6!dB;KHE|[KR">
+                                                <field name="NUM">8</field>
+                                              </block>
+                                            </value>
+                                            <value name="STAT">
+                                              <block type="variables_get" id="P;oFGrd*[t%l:2:(KJq`">
+                                                <field name="VAR">ldrLedState</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                              </block>
+                            </statement>
+                            <next>
+                              <block type="controls_if" id=":8kUli[mafjpOXAQ[(/T">
+                                <mutation else="1"></mutation>
+                                <value name="IF0">
+                                  <block type="logic_operation" id="SJ*@HO4zE`8%6Z!*=v-y">
+                                    <field name="OP">or2</field>
+                                    <value name="A">
+                                      <block type="logic_compare_log" id="BC.JhLM$01pA]P0|a/wh">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id=")]Jl]XF)gk-,^R%;ymK)">
+                                            <field name="VAR">soundValue</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="_z#EdpoXWaAQl!PGt._[">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="logic_compare_log" id="-,x)FnxzjiLZyuvx!}nk">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="rE*wbJ=YUJ3a%H#r@@?n">
+                                            <field name="VAR">soundValue</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="Ldf,f04LPk!kvv70($G/">
+                                            <field name="NUM">1023</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <statement name="DO0">
+                                  <block type="controls_if" id="(L]=6i5YbAJgFn?{U3eP">
+                                    <value name="IF0">
+                                      <block type="logic_compare_log" id="n0QU^QSslac!=BL@Xj,T">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="|cz@#-sjuZG,#1:E;(T;">
+                                            <field name="VAR">soundStartTime</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id="}R4/#_[pxZP@:#wR9M@v">
+                                            <field name="NUM">0</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="variables_set" id="sMi9#PWf7/M*/S=FDzwo">
+                                        <field name="VAR">soundStartTime</field>
+                                        <value name="VALUE">
+                                          <block type="variables_get" id="7jeCpzCSW{08zafa4mM}">
+                                            <field name="VAR">currentTime</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="controls_if" id="@Uw4_AE~qwo^6sQ9_}`}">
+                                        <value name="IF0">
+                                          <block type="logic_compare_log" id="Bg(*j,r/r+zNjPIL{z(6">
+                                            <field name="OP">GTE</field>
+                                            <value name="A">
+                                              <block type="math_arithmetic" id=";P/{f#OlvveU-)5%hGyj">
+                                                <field name="OP">MINUS</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="x+(KgrXO.F!!021/?3IV">
+                                                    <field name="VAR">currentTime</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="variables_get" id="{~?_2~aKjMj5{rNw/@zf">
+                                                    <field name="VAR">soundStartTime</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="variables_get" id="wzDxvnxa/3Kxjb))1EkA">
+                                                <field name="VAR">faultDelay</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="controls_if" id="jh@kpN=cnHj8(_kl8Xr0">
+                                            <value name="IF0">
+                                              <block type="logic_compare_log" id="iID?07mu-Yfsp#}yl7;A">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="/RI@bmTI*MS#442tc6kQ">
+                                                    <field name="VAR">soundFault</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="logic_hilov" id="5p(KCL5G{8D0H.-b{ppt">
+                                                    <field name="SPEED1">LOW</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="variables_set" id="2,a9buFnlWNg(IL%@r=T">
+                                                <field name="VAR">soundFault</field>
+                                                <value name="VALUE">
+                                                  <block type="logic_hilov" id="GY2VWa;``IXjA,H1L:`^">
+                                                    <field name="SPEED1">HIGH</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="serial_write_ln" id="s1V}T]yU)8)=9y-?xm`h">
+                                                    <value name="CONTENT">
+                                                      <block type="text" id="c_Gt0RP9Tvz4W9IyzDUU">
+                                                        <field name="TEXT">SENSOR FAULT: SOUND</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <statement name="ELSE">
+                                  <block type="variables_set" id="t?NB^i?Ch^f15w|WFLLN">
+                                    <field name="VAR">soundStartTime</field>
+                                    <value name="VALUE">
+                                      <block type="math_number" id="m%ZTq)K6Qg6e]X76b6g?">
+                                        <field name="NUM">0</field>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="N38~oqU.:Lg61Fq*a,i!">
+                                        <value name="IF0">
+                                          <block type="logic_compare_log" id="-e(uoP+vKIu^9JVDdz*R">
+                                            <field name="OP">EQ</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="l`qOxRB,Fm3mv.my_B$=">
+                                                <field name="VAR">soundFault</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="logic_hilov" id="}jobc!_M;4xI6Y=a4`}?">
+                                                <field name="SPEED1">HIGH</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="variables_set" id=",+.WN|):Y.Bo3o/cg[QV">
+                                            <field name="VAR">soundFault</field>
+                                            <value name="VALUE">
+                                              <block type="logic_hilov" id="t[(S-P_2rtds3Dr4!=y%">
+                                                <field name="SPEED1">LOW</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="serial_write_ln" id="B,aOpP$L@ct:=wvry,uf">
+                                                <value name="CONTENT">
+                                                  <block type="text" id="r-dJv0Q^HkGk.fRYU?.X">
+                                                    <field name="TEXT">SOUND SENSOR RECOVERED</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="variables_set" id="==SHj`WV87/=p^QoO7;_">
+                                            <field name="VAR">soundLedState</field>
+                                            <value name="VALUE">
+                                              <block type="logic_hilov" id="tJn(^(Z@i=%r8,PnwY}8">
+                                                <field name="SPEED1">LOW</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="digital_write_highlow" id="-u1Gs/}5`F1qfH0}Zan-">
+                                                <field name="STATE">LOW</field>
+                                                <value name="PIN">
+                                                  <block type="math_number" id="(rOoc]Ux!Bi9I*e9Az($">
+                                                    <field name="NUM">9</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </statement>
+                                <next>
+                                  <block type="controls_if" id="KJ@g^~j{}3So$6p5#lof">
+                                    <value name="IF0">
+                                      <block type="logic_compare_log" id="^Ts8KnB%;r/bgH_aslTm">
+                                        <field name="OP">EQ</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="]c!$%6@NB4DR4XyCwwJ{">
+                                            <field name="VAR">soundFault</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="logic_hilov" id=":tN|2LU{)#wPZ`Rqv,./">
+                                            <field name="SPEED1">HIGH</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="controls_if" id="Lsm=ZZ.|NTL_Xt;$r=)m">
+                                        <value name="IF0">
+                                          <block type="logic_compare_log" id="=Dy]}T=+MXm07,n%^y}R">
+                                            <field name="OP">GTE</field>
+                                            <value name="A">
+                                              <block type="math_arithmetic" id="LAbzJ:fgOE8k=_3s@l4]">
+                                                <field name="OP">MINUS</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="PnZhWrDkcJvL_-JO7k4/">
+                                                    <field name="VAR">currentTime</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="variables_get" id=":?Gx=m_:]i=}HMgAlX6b">
+                                                    <field name="VAR">soundBlinkTime</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="variables_get" id="y,Fa$Za]K#p8$|*XqQ*=">
+                                                <field name="VAR">blinkDelay</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="variables_set" id="Wzx?jA[ZsjmF5~z`+MA@">
+                                            <field name="VAR">soundBlinkTime</field>
+                                            <value name="VALUE">
+                                              <block type="variables_get" id="EJXu0I.wvh;0[0)gVro.">
+                                                <field name="VAR">currentTime</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="CUrgp{Hd3nRb0R`h0p6_">
+                                                <mutation else="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_compare_log" id="^mNfg=sNWB-41d(XXrRa">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="lwS+}S`1pq4p;=}tg4LO">
+                                                        <field name="VAR">soundLedState</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="logic_hilov" id="|hxTR|u.XqCccVC/+33/">
+                                                        <field name="SPEED1">HIGH</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="variables_set" id="MK=$Suzcu,YGakBOQA2N">
+                                                    <field name="VAR">soundLedState</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_hilov" id="-Y?riB@qU1;T4Lm=HpjK">
+                                                        <field name="SPEED1">LOW</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <statement name="ELSE">
+                                                  <block type="variables_set" id="hJYJa]o}W^q1l4p0N[aW">
+                                                    <field name="VAR">soundLedState</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_hilov" id="y/h8nL=miQYVzf6kZ/:H">
+                                                        <field name="SPEED1">HIGH</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="inout_digital_write" id="##bK;}:QFO@2Oc{Wr%h#">
+                                                    <value name="PIN">
+                                                      <block type="math_number" id="wsHg$q+oLf%y9]qG$U-$">
+                                                        <field name="NUM">9</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="STAT">
+                                                      <block type="variables_get" id="P;u+~E4x+*WS$lj6lBH(">
+                                                        <field name="VAR">soundLedState</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="controls_if" id="jlEw|HWYjV-%$C}r#n$M">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="logic_operation" id="QdkvhEGlr{%tMuw5@D)(">
+                                            <field name="OP">or2</field>
+                                            <value name="A">
+                                              <block type="logic_compare_log" id="@p}6!q0T|)7w_L7.N`h]">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="i`,g.Ez~uPRaSPh:47*e">
+                                                    <field name="VAR">tempValue</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="VgGwoS]A`@*?S35Uv0P$">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="logic_compare_log" id="C@s@NOYJ%^F=KY3,+Jv/">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id=",]2@[].2U29A`5`-97}P">
+                                                    <field name="VAR">tempValue</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="rzhU7`i+qz!E?xYbRcIb">
+                                                    <field name="NUM">1023</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="controls_if" id="JT/fI|+(8y$RKR=ofv8w">
+                                            <value name="IF0">
+                                              <block type="logic_compare_log" id="ogBVl#SEd|pgl52Cz+J)">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="Xyp^#sRZnT0RUl`{aqQ:">
+                                                    <field name="VAR">tempStartTime</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="math_number" id="qyo,Ocr1jrv52B_)jTCS">
+                                                    <field name="NUM">0</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="variables_set" id=":n#rl_{vW|x$v1G{AU+V">
+                                                <field name="VAR">tempStartTime</field>
+                                                <value name="VALUE">
+                                                  <block type="variables_get" id="rRAK%V8.?dYc5B/O[s+2">
+                                                    <field name="VAR">currentTime</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="bIC-GZy:oJbJRbrLqKb6">
+                                                <value name="IF0">
+                                                  <block type="logic_compare_log" id="[D28(9,6p|j;4GD4RGOl">
+                                                    <field name="OP">GTE</field>
+                                                    <value name="A">
+                                                      <block type="math_arithmetic" id="m=U.*Q$@=Vu71++pw,$6">
+                                                        <field name="OP">MINUS</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id=":u$(Z=*V7tbMUVNTYS(6">
+                                                            <field name="VAR">currentTime</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="variables_get" id="}J#`f7:wt3qU^?RO2$sv">
+                                                            <field name="VAR">tempStartTime</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id=":7SpseHVEpJSSzc]p8g1">
+                                                        <field name="VAR">faultDelay</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="controls_if" id="z-;R9$fsX]5fQa$k-[^a">
+                                                    <value name="IF0">
+                                                      <block type="logic_compare_log" id="JPxp1yr*O1#?K5(:t}Ex">
+                                                        <field name="OP">EQ</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="/P#(Kvkom7~|RhkgLVT2">
+                                                            <field name="VAR">tempFault</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="logic_hilov" id="g/LEC(X~~`2NIM:0PXFV">
+                                                            <field name="SPEED1">LOW</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <statement name="DO0">
+                                                      <block type="variables_set" id="u?CUSMr1Yl:;,Ph^VRm`">
+                                                        <field name="VAR">tempFault</field>
+                                                        <value name="VALUE">
+                                                          <block type="logic_hilov" id="k%Ywq@V{e6+t%oTa$)0U">
+                                                            <field name="SPEED1">HIGH</field>
+                                                          </block>
+                                                        </value>
+                                                        <next>
+                                                          <block type="serial_write_ln" id=":Eo*Emp.uNCQQS2Zp4mm">
+                                                            <value name="CONTENT">
+                                                              <block type="text" id="OROEoeZ??_b5y:n2^!dz">
+                                                                <field name="TEXT">SENSOR FAULT: TEMPERATURE</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </statement>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="variables_set" id="jgtOfrIwZijc}O3oOcmb">
+                                            <field name="VAR">tempStartTime</field>
+                                            <value name="VALUE">
+                                              <block type="math_number" id="8!yuIyt6kI/_Xr-j=06@">
+                                                <field name="NUM">0</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="controls_if" id="l?8Lz8HnNAv)f4{x.:4f">
+                                                <value name="IF0">
+                                                  <block type="logic_compare_log" id="BaW*m*Kbk#ML4cPkfQ*z">
+                                                    <field name="OP">EQ</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="7fjjqva9j46fwUc@!x1l">
+                                                        <field name="VAR">tempFault</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="logic_hilov" id="mw}-k*E*fQv~2J}HxXi~">
+                                                        <field name="SPEED1">HIGH</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="variables_set" id="b|;O*)/-T[9y0_}~DQ?W">
+                                                    <field name="VAR">tempFault</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_hilov" id="N4ZwCWuz=@HJgB}X%l6~">
+                                                        <field name="SPEED1">LOW</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="serial_write_ln" id="[15^e;kP+wNqwB5c:n83">
+                                                        <value name="CONTENT">
+                                                          <block type="text" id="D==X[$,`M:;Q{`oB:E_A">
+                                                            <field name="TEXT">TEMPERATURE SENSOR RECOVERED</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="variables_set" id="B$?4FqtH;7X[ywzXSW15">
+                                                    <field name="VAR">tempLedState</field>
+                                                    <value name="VALUE">
+                                                      <block type="logic_hilov" id="H1?vysIb4WDlI!wh5{E/">
+                                                        <field name="SPEED1">LOW</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="digital_write_highlow" id="g9,KiV.|JxTqppdW!3y=">
+                                                        <field name="STATE">LOW</field>
+                                                        <value name="PIN">
+                                                          <block type="math_number" id="Vo|I#F@GE[dEu71VFEjA">
+                                                            <field name="NUM">10</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="lhhZ*[xUPEK9*d8WN$Un">
+                                            <value name="IF0">
+                                              <block type="logic_compare_log" id="e}L(@5Kv)..AEvzKAF-c">
+                                                <field name="OP">EQ</field>
+                                                <value name="A">
+                                                  <block type="variables_get" id="K+a/9L`:wcVDWj-*w?W;">
+                                                    <field name="VAR">tempFault</field>
+                                                  </block>
+                                                </value>
+                                                <value name="B">
+                                                  <block type="logic_hilov" id="bIM^_/gc_]U~]pq~O6bJ">
+                                                    <field name="SPEED1">HIGH</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="controls_if" id="L-L?nRatlH?B;ZV.]_p9">
+                                                <value name="IF0">
+                                                  <block type="logic_compare_log" id="l]tK?f,EaK$h(t$tg8l%">
+                                                    <field name="OP">GTE</field>
+                                                    <value name="A">
+                                                      <block type="math_arithmetic" id="Tq_UmAo/My)X?0qU)-9r">
+                                                        <field name="OP">MINUS</field>
+                                                        <value name="A">
+                                                          <block type="variables_get" id="javJOiwUm]3l;2OJN]Z[">
+                                                            <field name="VAR">currentTime</field>
+                                                          </block>
+                                                        </value>
+                                                        <value name="B">
+                                                          <block type="variables_get" id="dXsc7}/gMZ3~Xxk_mWeZ">
+                                                            <field name="VAR">tempBlinkTime</field>
+                                                          </block>
+                                                        </value>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id="2pRdQLSm~_Yb(7q=Ub8%">
+                                                        <field name="VAR">blinkDelay</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="variables_set" id="R7K3f4va.$B_szV@3~`7">
+                                                    <field name="VAR">tempBlinkTime</field>
+                                                    <value name="VALUE">
+                                                      <block type="variables_get" id="QuJ0M#^rAuP*FF0FN6lX">
+                                                        <field name="VAR">currentTime</field>
+                                                      </block>
+                                                    </value>
+                                                    <next>
+                                                      <block type="controls_if" id="MR.|amI`hQFM+ljeSw|=">
+                                                        <mutation else="1"></mutation>
+                                                        <value name="IF0">
+                                                          <block type="logic_compare_log" id="B]LQs^6ROIo.Z8qsucB0">
+                                                            <field name="OP">EQ</field>
+                                                            <value name="A">
+                                                              <block type="variables_get" id="S}Tp*uiVCp9R3QmYtgj/">
+                                                                <field name="VAR">tempLedState</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="B">
+                                                              <block type="logic_hilov" id="Hd:hEM{!P*=;_}}P*H?0">
+                                                                <field name="SPEED1">HIGH</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </value>
+                                                        <statement name="DO0">
+                                                          <block type="variables_set" id="0/L_A}N-9bAY{3|r+NF0">
+                                                            <field name="VAR">tempLedState</field>
+                                                            <value name="VALUE">
+                                                              <block type="logic_hilov" id="Cs.k|eLS;PvKukhK*1?a">
+                                                                <field name="SPEED1">LOW</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </statement>
+                                                        <statement name="ELSE">
+                                                          <block type="variables_set" id="CoZ:J3kHssyUsaHuF$]I">
+                                                            <field name="VAR">tempLedState</field>
+                                                            <value name="VALUE">
+                                                              <block type="logic_hilov" id="w?trm5~=}3!Y3glZ:$2j">
+                                                                <field name="SPEED1">HIGH</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </statement>
+                                                        <next>
+                                                          <block type="inout_digital_write" id="A!*MKQqNQ)rW7Wmq%n^-">
+                                                            <value name="PIN">
+                                                              <block type="math_number" id="OQ9n6VcZSiSfXZxcEv;Y">
+                                                                <field name="NUM">10</field>
+                                                              </block>
+                                                            </value>
+                                                            <value name="STAT">
+                                                              <block type="variables_get" id="m={AY7XnzBJ]um.BGWa5">
+                                                                <field name="VAR">tempLedState</field>
+                                                              </block>
+                                                            </value>
+                                                          </block>
+                                                        </next>
+                                                      </block>
+                                                    </next>
+                                                  </block>
+                                                </statement>
+                                              </block>
+                                            </statement>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>
