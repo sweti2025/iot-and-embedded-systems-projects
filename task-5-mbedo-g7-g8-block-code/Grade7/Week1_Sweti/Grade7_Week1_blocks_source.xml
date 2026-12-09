@@ -1,0 +1,417 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="e_D5o*P:~cy~w^u]jXMt">mq2Pin</variable>
+    <variable id=";9~d,JoOE5xFl;,Y@@4{">mq2Value</variable>
+    <variable id="$5mQ0yjj_PhnGPi~qqO.">mq135Pin</variable>
+    <variable id="o0/4-2ZkQ!eXA,?A~F4u">mq135Value</variable>
+    <variable id="4Zp$a00o|WgXd*hy0Y!h">greenLED</variable>
+    <variable id="ZO}FxsB.W#CMF:`0W]hH">yellowLED</variable>
+    <variable id="6597(J+I:r^zWKn)SbjI">redLED</variable>
+    <variable id="cKbPOnmJyU*mAxa~+=-[">blueLED</variable>
+    <variable id="9p]Svo4N@a5;S-ekERa_">buzzer</variable>
+    <variable id="d]A[Oic%-M-niCKL,ux{">mq2Alert</variable>
+    <variable id="y?5!/N#gHKd53*,W@@e[">mq135Alert</variable>
+  </variables>
+  <block type="ca_setup_declaration_loop" id="2NI-$KHO}VXKlSK;p960" x="20" y="20">
+    <statement name="DECLARATION">
+      <block type="variables_set_init" id="he1.1;3~(:0Z-L635Sv$">
+        <field name="QUALIFIER"></field>
+        <field name="VAR" id="e_D5o*P:~cy~w^u]jXMt">mq2Pin</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="ca_analog_pin" id="GVW#a;+4Ig8}B5[@%h}3">
+            <field name="PIN">A0</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="Zk,xjez2)-fyCW!m%$g.">
+            <field name="QUALIFIER"></field>
+            <field name="VAR" id="$5mQ0yjj_PhnGPi~qqO.">mq135Pin</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="ca_analog_pin" id="2[k=J[Pmg)xwM)Dc,-gk">
+                <field name="PIN">A1</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="_M5S2;G2|23yPjHE_#g,">
+                <field name="QUALIFIER"></field>
+                <field name="VAR" id="4Zp$a00o|WgXd*hy0Y!h">greenLED</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="math_number" id="GV`IG~%47!qPRkX2[k(P">
+                    <field name="NUM">8</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="8f:SKMuV+TL8=(on#/tB">
+                    <field name="QUALIFIER"></field>
+                    <field name="VAR" id="ZO}FxsB.W#CMF:`0W]hH">yellowLED</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="ax,vNfZGsT#R7n3FLPlo">
+                        <field name="NUM">9</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="variables_set_init" id="xHRNl!]wQ,pltLn9`4_@">
+                        <field name="QUALIFIER"></field>
+                        <field name="VAR" id="6597(J+I:r^zWKn)SbjI">redLED</field>
+                        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                        <value name="VALUE">
+                          <block type="math_number" id="69kx9aRN]Ck6+{zD:a#:">
+                            <field name="NUM">10</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="variables_set_init" id="Q93m2:vU-K`c54S5=A=o">
+                            <field name="QUALIFIER"></field>
+                            <field name="VAR" id="cKbPOnmJyU*mAxa~+=-[">blueLED</field>
+                            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                            <value name="VALUE">
+                              <block type="math_number" id="!1F0Qv+e4r{c2.gFz!U~">
+                                <field name="NUM">11</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set_init" id="r4frL.t46}!PP*.?gdTy">
+                                <field name="QUALIFIER"></field>
+                                <field name="VAR" id="9p]Svo4N@a5;S-ekERa_">buzzer</field>
+                                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                                <value name="VALUE">
+                                  <block type="math_number" id="4!vdE0/xYA[V*aIAL*8o">
+                                    <field name="NUM">12</field>
+                                  </block>
+                                </value>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="MySetup">
+      <block type="ca_serial_begin" id="q;dpg8QdiEk.3ppQ.-ND">
+        <field name="BAUD">9600</field>
+        <next>
+          <block type="ca_pin_mode_var" id="9=gaMG?F#0tHEw0ylWV*">
+            <field name="MODE">OUTPUT</field>
+            <value name="PIN">
+              <block type="variables_get" id="mEE(dx):I}+MC~(X,iJp">
+                <field name="VAR" id="4Zp$a00o|WgXd*hy0Y!h">greenLED</field>
+              </block>
+            </value>
+            <next>
+              <block type="ca_pin_mode_var" id="8|wfj]o6m}_wUlv}43tH">
+                <field name="MODE">OUTPUT</field>
+                <value name="PIN">
+                  <block type="variables_get" id="1`3aK[47CK{.=@ccK%M1">
+                    <field name="VAR" id="ZO}FxsB.W#CMF:`0W]hH">yellowLED</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="ca_pin_mode_var" id="mfzH-~1VNa9`A3/OXnjs">
+                    <field name="MODE">OUTPUT</field>
+                    <value name="PIN">
+                      <block type="variables_get" id="H4O*ESU-Pb9]/HWrL@8u">
+                        <field name="VAR" id="6597(J+I:r^zWKn)SbjI">redLED</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="ca_pin_mode_var" id="=YzghUAs8M8OaC+8OiBP">
+                        <field name="MODE">OUTPUT</field>
+                        <value name="PIN">
+                          <block type="variables_get" id="Tw!`(F75;Vg1x{,Rrwp8">
+                            <field name="VAR" id="cKbPOnmJyU*mAxa~+=-[">blueLED</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="ca_pin_mode_var" id="DF0#@Vc*D;B(rTtyM0G1">
+                            <field name="MODE">OUTPUT</field>
+                            <value name="PIN">
+                              <block type="variables_get" id="a4s,{%4/picEaRcH$?CR">
+                                <field name="VAR" id="9p]Svo4N@a5;S-ekERa_">buzzer</field>
+                              </block>
+                            </value>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="MyLoop">
+      <block type="variables_set_init" id="fUKHTXDj1h^jjM6$}F(x">
+        <field name="QUALIFIER"></field>
+        <field name="VAR" id=";9~d,JoOE5xFl;,Y@@4{">mq2Value</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="ca_analog_read_var" id="R7y6,nx~`R`464q77l}7">
+            <value name="PIN">
+              <block type="variables_get" id=":D]b$)qRqVqw^vf^kE{n">
+                <field name="VAR" id="e_D5o*P:~cy~w^u]jXMt">mq2Pin</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="-:R{)xKsD?gUu^fva86S">
+            <field name="QUALIFIER"></field>
+            <field name="VAR" id="o0/4-2ZkQ!eXA,?A~F4u">mq135Value</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="ca_analog_read_var" id="i,%_F4itT(mIKNpj0IWh">
+                <value name="PIN">
+                  <block type="variables_get" id="$NKK$J)c32E$wcuSKnEc">
+                    <field name="VAR" id="$5mQ0yjj_PhnGPi~qqO.">mq135Pin</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="ca_serial_print" id="pkC(f_hhf_3c#Q,NaTfk">
+                <value name="VALUE">
+                  <block type="text" id="|W`tBSTS(D@NQMq[;qh*">
+                    <field name="TEXT">MQ2: </field>
+                  </block>
+                </value>
+                <next>
+                  <block type="ca_serial_print" id="K%:[IeKvC2pK(H|*!!*R">
+                    <value name="VALUE">
+                      <block type="variables_get" id="[l,6XzJm7)f2uAaaMQr4">
+                        <field name="VAR" id=";9~d,JoOE5xFl;,Y@@4{">mq2Value</field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="ca_serial_print" id="Bg;eHo!DH(M|}SlgdbCa">
+                        <value name="VALUE">
+                          <block type="text" id="S^!3:iY6B;:_TX$dAbQ{">
+                            <field name="TEXT">  MQ135: </field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="ca_serial_println" id="7!Rvk)9).-|N])35_WSn">
+                            <value name="VALUE">
+                              <block type="variables_get" id="dLZN|Wp]i`*QJyL~`PKH">
+                                <field name="VAR" id="o0/4-2ZkQ!eXA,?A~F4u">mq135Value</field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="variables_set_init" id="]qfV)SgyL6BXPW~%TA!i">
+                                <field name="QUALIFIER"></field>
+                                <field name="VAR" id="d]A[Oic%-M-niCKL,ux{">mq2Alert</field>
+                                <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                <value name="VALUE">
+                                  <block type="logic_compare" id="gH{|!DPIatP8OAmv+`t(">
+                                    <field name="OP">GT</field>
+                                    <value name="A">
+                                      <block type="variables_get" id="(+qx:O9(b,6cV)tQi:Zc">
+                                        <field name="VAR" id=";9~d,JoOE5xFl;,Y@@4{">mq2Value</field>
+                                      </block>
+                                    </value>
+                                    <value name="B">
+                                      <block type="math_number" id="Z(9w,kzA(ymQ,E=De6OW">
+                                        <field name="NUM">500</field>
+                                      </block>
+                                    </value>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="variables_set_init" id="]tp1X|O]V$Zc*(_`VNcq">
+                                    <field name="QUALIFIER"></field>
+                                    <field name="VAR" id="y?5!/N#gHKd53*,W@@e[">mq135Alert</field>
+                                    <field name="VARIABLE_SETTYPE_TYPE">BOOLEAN</field>
+                                    <value name="VALUE">
+                                      <block type="logic_compare" id="QnCfan@%%F1uVB-zmS0C">
+                                        <field name="OP">GT</field>
+                                        <value name="A">
+                                          <block type="variables_get" id="B^HcATOuHGIgHTt.@P0Q">
+                                            <field name="VAR" id="o0/4-2ZkQ!eXA,?A~F4u">mq135Value</field>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="math_number" id=".3Vkm|yS;WO,?IgWSuym">
+                                            <field name="NUM">500</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <next>
+                                      <block type="controls_if" id="/R@Cy(SIm%7BU8UgY]J,">
+                                        <mutation else="1"></mutation>
+                                        <value name="IF0">
+                                          <block type="variables_get" id="`~tiRcwYC:uAJdAbcD1c">
+                                            <field name="VAR" id="d]A[Oic%-M-niCKL,ux{">mq2Alert</field>
+                                          </block>
+                                        </value>
+                                        <statement name="DO0">
+                                          <block type="ca_digital_write_var" id="o45ZFwmP]LREG{4%(QRw">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="variables_get" id="hek62A#^e%M^(f9(RtPe">
+                                                <field name="VAR" id="6597(J+I:r^zWKn)SbjI">redLED</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="ca_digital_write_var" id=".]^Dfz4ka_2+eL3){#FL">
+                                                <field name="STATE">LOW</field>
+                                                <value name="PIN">
+                                                  <block type="variables_get" id="(q4rAQf!48d*eL%[UPvi">
+                                                    <field name="VAR" id="4Zp$a00o|WgXd*hy0Y!h">greenLED</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <statement name="ELSE">
+                                          <block type="ca_digital_write_var" id="s?@Rv4!CFOP+_?8J[[;X">
+                                            <field name="STATE">LOW</field>
+                                            <value name="PIN">
+                                              <block type="variables_get" id="JnIc,s)+_la,/;Oc/+K?">
+                                                <field name="VAR" id="6597(J+I:r^zWKn)SbjI">redLED</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="ca_digital_write_var" id="K3zv[hRmH4@h#k!]kvgW">
+                                                <field name="STATE">HIGH</field>
+                                                <value name="PIN">
+                                                  <block type="variables_get" id="b13TtP,zt(oXRFBYYa%3">
+                                                    <field name="VAR" id="4Zp$a00o|WgXd*hy0Y!h">greenLED</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </statement>
+                                        <next>
+                                          <block type="controls_if" id="_MFO]_@5$e;)48Z[iiqx">
+                                            <mutation else="1"></mutation>
+                                            <value name="IF0">
+                                              <block type="variables_get" id="zeh@C4]_r73~TN6vu1ov">
+                                                <field name="VAR" id="y?5!/N#gHKd53*,W@@e[">mq135Alert</field>
+                                              </block>
+                                            </value>
+                                            <statement name="DO0">
+                                              <block type="ca_digital_write_var" id="HXpGIPGjrnl|8a5q2K4a">
+                                                <field name="STATE">HIGH</field>
+                                                <value name="PIN">
+                                                  <block type="variables_get" id="n8]5|O,2H:%fP,GT#:kb">
+                                                    <field name="VAR" id="cKbPOnmJyU*mAxa~+=-[">blueLED</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="ca_digital_write_var" id="u/7,*q=v6OKFqRl`*a=)">
+                                                    <field name="STATE">LOW</field>
+                                                    <value name="PIN">
+                                                      <block type="variables_get" id="1HcJKXcq{{U=^)1R;+lG">
+                                                        <field name="VAR" id="ZO}FxsB.W#CMF:`0W]hH">yellowLED</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <statement name="ELSE">
+                                              <block type="ca_digital_write_var" id="?se)9?[CS=9=%1{@JFgS">
+                                                <field name="STATE">LOW</field>
+                                                <value name="PIN">
+                                                  <block type="variables_get" id="//xMj=apAGmv%b3|f1BY">
+                                                    <field name="VAR" id="cKbPOnmJyU*mAxa~+=-[">blueLED</field>
+                                                  </block>
+                                                </value>
+                                                <next>
+                                                  <block type="ca_digital_write_var" id="V}nDck:bC9kC,.p$6;^m">
+                                                    <field name="STATE">HIGH</field>
+                                                    <value name="PIN">
+                                                      <block type="variables_get" id="UwkIuSrwM9iER~W58/NX">
+                                                        <field name="VAR" id="ZO}FxsB.W#CMF:`0W]hH">yellowLED</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </statement>
+                                            <next>
+                                              <block type="controls_if" id="b0l5x,7Wz2Kb/w;^8tbk">
+                                                <mutation else="1"></mutation>
+                                                <value name="IF0">
+                                                  <block type="logic_operation" id="T4TMjKw|fm/P1J4Z_pwI">
+                                                    <field name="OP">OR</field>
+                                                    <value name="A">
+                                                      <block type="variables_get" id="{rH-:hln6i,1BXtgQL[R">
+                                                        <field name="VAR" id="d]A[Oic%-M-niCKL,ux{">mq2Alert</field>
+                                                      </block>
+                                                    </value>
+                                                    <value name="B">
+                                                      <block type="variables_get" id="CV6Esp1H:qV#1(oMw4B#">
+                                                        <field name="VAR" id="y?5!/N#gHKd53*,W@@e[">mq135Alert</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </value>
+                                                <statement name="DO0">
+                                                  <block type="ca_digital_write_var" id=";N.?e53ZMKil@E(Zf/T.">
+                                                    <field name="STATE">HIGH</field>
+                                                    <value name="PIN">
+                                                      <block type="variables_get" id="FN7nos~vQ*6ws-w:%B:x">
+                                                        <field name="VAR" id="9p]Svo4N@a5;S-ekERa_">buzzer</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <statement name="ELSE">
+                                                  <block type="ca_digital_write_var" id="SE+#4DrBORK%.fB`rBtG">
+                                                    <field name="STATE">LOW</field>
+                                                    <value name="PIN">
+                                                      <block type="variables_get" id="*om3DOZqMv{c8-6_vgs2">
+                                                        <field name="VAR" id="9p]Svo4N@a5;S-ekERa_">buzzer</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </statement>
+                                                <next>
+                                                  <block type="ca_delay" id="pl=dsLC+uX]Xc/zE?EwT">
+                                                    <value name="MILLISECONDS">
+                                                      <block type="math_number" id="$DHct!ed?=/S]!XEW0`c">
+                                                        <field name="NUM">1000</field>
+                                                      </block>
+                                                    </value>
+                                                  </block>
+                                                </next>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

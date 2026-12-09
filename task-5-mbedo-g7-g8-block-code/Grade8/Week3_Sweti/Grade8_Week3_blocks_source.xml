@@ -1,0 +1,297 @@
+<xml xmlns="https://developers.google.com/blockly/xml">
+  <variables>
+    <variable id="W/}l7q1`_5nKI-_~dzF$">smokePin</variable>
+    <variable id="{^P$^I8G|x)DnJce^!L{">smokeValue</variable>
+    <variable id="xT(xyLX!NMtJ9F)#/x.#">pulsePin</variable>
+    <variable id="irjf,wt;l4V^;WNmi_Z:">pulseValue</variable>
+    <variable id="OPBuljntjF9@59TI7tv6">greenLED</variable>
+    <variable id="v$s[}#M2|l_G4T`PY_;c">bpm</variable>
+    <variable id="jiYh~9W0IpzE+3^CGWdP">redLED</variable>
+  </variables>
+  <block type="ca_setup_declaration_loop" id="9ypJG6k|O}A-;$f6957)" x="20" y="20">
+    <statement name="DECLARATION">
+      <block type="variables_set_init" id="pyU3mE]x=P.cbc{m8AG-">
+        <field name="QUALIFIER">const</field>
+        <field name="VAR" id="W/}l7q1`_5nKI-_~dzF$">smokePin</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="ca_analog_pin" id="mj|V@qz*fLAd!.:@TU([">
+            <field name="PIN">A0</field>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="g0^HeHfP|pcrcD4960QX">
+            <field name="QUALIFIER">const</field>
+            <field name="VAR" id="xT(xyLX!NMtJ9F)#/x.#">pulsePin</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="ca_analog_pin" id="oaS9Ed%v}n2QL{Vg45Mu">
+                <field name="PIN">A1</field>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="8ln,4N:j6S/+(6i3N9,$">
+                <field name="QUALIFIER">const</field>
+                <field name="VAR" id="OPBuljntjF9@59TI7tv6">greenLED</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="math_number" id="I.cec5J)E7cW`sL:*~L,">
+                    <field name="NUM">2</field>
+                  </block>
+                </value>
+                <next>
+                  <block type="variables_set_init" id="6V-Ty`z#IQMYKWW4%sur">
+                    <field name="QUALIFIER">const</field>
+                    <field name="VAR" id="jiYh~9W0IpzE+3^CGWdP">redLED</field>
+                    <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                    <value name="VALUE">
+                      <block type="math_number" id="{YtP]+z3MYHB|su1#J)c">
+                        <field name="NUM">3</field>
+                      </block>
+                    </value>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="MySetup">
+      <block type="ca_serial_begin" id="l1MMn|{O1o^:/IsR(;r+">
+        <field name="BAUD">9600</field>
+        <next>
+          <block type="ca_pin_mode_var" id="l#fVy?H,ul}Li$:{f::g">
+            <field name="MODE">OUTPUT</field>
+            <value name="PIN">
+              <block type="variables_get" id="r24pj}z|(*)M~70VsR%T">
+                <field name="VAR" id="OPBuljntjF9@59TI7tv6">greenLED</field>
+              </block>
+            </value>
+            <next>
+              <block type="ca_pin_mode_var" id="$q95JXf6C6,xaC-_[k6/">
+                <field name="MODE">OUTPUT</field>
+                <value name="PIN">
+                  <block type="variables_get" id="DyMAELZ-aobr_MPH8lWE">
+                    <field name="VAR" id="jiYh~9W0IpzE+3^CGWdP">redLED</field>
+                  </block>
+                </value>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+    <statement name="MyLoop">
+      <block type="variables_set_init" id=",lbDgq_k7]gljmyjg^l)">
+        <field name="QUALIFIER"></field>
+        <field name="VAR" id="{^P$^I8G|x)DnJce^!L{">smokeValue</field>
+        <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+        <value name="VALUE">
+          <block type="ca_analog_read_var" id="HYaRP3^eEyu@l{p!~.Iy">
+            <value name="PIN">
+              <block type="variables_get" id="~E]*8WKVRyu@hwO#t(u1">
+                <field name="VAR" id="W/}l7q1`_5nKI-_~dzF$">smokePin</field>
+              </block>
+            </value>
+          </block>
+        </value>
+        <next>
+          <block type="variables_set_init" id="FQn}C-+-TAAP,bZe]_KO">
+            <field name="QUALIFIER"></field>
+            <field name="VAR" id="irjf,wt;l4V^;WNmi_Z:">pulseValue</field>
+            <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+            <value name="VALUE">
+              <block type="ca_analog_read_var" id="RxSSPCV-n_N2MA#n?(FZ">
+                <value name="PIN">
+                  <block type="variables_get" id="O{zy)6=zy5N4vLlom_Nc">
+                    <field name="VAR" id="xT(xyLX!NMtJ9F)#/x.#">pulsePin</field>
+                  </block>
+                </value>
+              </block>
+            </value>
+            <next>
+              <block type="variables_set_init" id="VSwIfZx_!qax=RpcL=(J">
+                <field name="QUALIFIER"></field>
+                <field name="VAR" id="v$s[}#M2|l_G4T`PY_;c">bpm</field>
+                <field name="VARIABLE_SETTYPE_TYPE">NUMBER</field>
+                <value name="VALUE">
+                  <block type="ca_math_map" id="I]vR,}^mgArR./P$jk+:">
+                    <value name="VAL">
+                      <block type="variables_get" id="Rj*F;//6(*Arx%)OZ`.E">
+                        <field name="VAR" id="irjf,wt;l4V^;WNmi_Z:">pulseValue</field>
+                      </block>
+                    </value>
+                    <value name="F_LOW">
+                      <block type="math_number" id="he()9w5r}tOi/$.EGaMD">
+                        <field name="NUM">0</field>
+                      </block>
+                    </value>
+                    <value name="F_HIGH">
+                      <block type="math_number" id="%Q5($_Hiy,epnL*D[Z?|">
+                        <field name="NUM">1023</field>
+                      </block>
+                    </value>
+                    <value name="T_LOW">
+                      <block type="math_number" id="VG0$jxZ?vd%S!7,_3Aw2">
+                        <field name="NUM">60</field>
+                      </block>
+                    </value>
+                    <value name="T_HIGH">
+                      <block type="math_number" id="N*y?cT7xbP~w-(f/|saL">
+                        <field name="NUM">140</field>
+                      </block>
+                    </value>
+                  </block>
+                </value>
+                <next>
+                  <block type="ca_serial_print" id="+uH)?Wg!9CX2pP,R99ou">
+                    <value name="VALUE">
+                      <block type="text" id="rEH:qeP:91Zs.EiOSC=,">
+                        <field name="TEXT">Smoke: </field>
+                      </block>
+                    </value>
+                    <next>
+                      <block type="ca_serial_print" id="Bt(Eeldi$m)cE.?7I}Ws">
+                        <value name="VALUE">
+                          <block type="variables_get" id="1w!f?g?n(Fdw6a1Zeb-K">
+                            <field name="VAR" id="{^P$^I8G|x)DnJce^!L{">smokeValue</field>
+                          </block>
+                        </value>
+                        <next>
+                          <block type="ca_serial_print" id="~vDPj8_C:6Y%?)w55h{q">
+                            <value name="VALUE">
+                              <block type="text" id="Rxy1;ISFt[V|@f!_6g+R">
+                                <field name="TEXT"> | BPM: </field>
+                              </block>
+                            </value>
+                            <next>
+                              <block type="ca_serial_println" id="o^D0Vr]lc4k:wQ%~v^{4">
+                                <value name="VALUE">
+                                  <block type="variables_get" id="^k`M^~o$LJg%.T1YPJ{.">
+                                    <field name="VAR" id="v$s[}#M2|l_G4T`PY_;c">bpm</field>
+                                  </block>
+                                </value>
+                                <next>
+                                  <block type="controls_if" id="XspG$4^w@C=1Qwl.KjyF">
+                                    <mutation else="1"></mutation>
+                                    <value name="IF0">
+                                      <block type="logic_operation" id="y[aY2jf{Di)K.}I*lY;Z">
+                                        <field name="OP">AND</field>
+                                        <value name="A">
+                                          <block type="logic_compare" id="wxeRN2Am(mLl!N[87l8d">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="oJS_T#O.JlMtaz+Js.F#">
+                                                <field name="VAR" id="{^P$^I8G|x)DnJce^!L{">smokeValue</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="N)h`fJ#TLsu~O)@2[lzn">
+                                                <field name="NUM">400</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                        <value name="B">
+                                          <block type="logic_compare" id=":?u)IpGtvNi4?xeK%C}r">
+                                            <field name="OP">GT</field>
+                                            <value name="A">
+                                              <block type="variables_get" id="b/396*h2Gh$R?z_`=!5+">
+                                                <field name="VAR" id="v$s[}#M2|l_G4T`PY_;c">bpm</field>
+                                              </block>
+                                            </value>
+                                            <value name="B">
+                                              <block type="math_number" id="m8UB2OPD~w^cUo+siLKL">
+                                                <field name="NUM">100</field>
+                                              </block>
+                                            </value>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </value>
+                                    <statement name="DO0">
+                                      <block type="ca_digital_write_var" id="k^X?x8?sRjm#xW,sRZ^E">
+                                        <field name="STATE">HIGH</field>
+                                        <value name="PIN">
+                                          <block type="variables_get" id="o?(vz--6fv}hW3V89LCj">
+                                            <field name="VAR" id="jiYh~9W0IpzE+3^CGWdP">redLED</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="ca_digital_write_var" id="gzlYOhE6YdMg^Iroi1J{">
+                                            <field name="STATE">LOW</field>
+                                            <value name="PIN">
+                                              <block type="variables_get" id="``{m[~e;i`]~]to^#.ym">
+                                                <field name="VAR" id="OPBuljntjF9@59TI7tv6">greenLED</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="ca_serial_println" id="tp2AHE^pbf;ChV`4LYU-">
+                                                <value name="VALUE">
+                                                  <block type="text" id="4LYg=8/2Wj8PMnJ@.HU0">
+                                                    <field name="TEXT">STRESS ALERT - Possible Panic From Smoke!</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <statement name="ELSE">
+                                      <block type="ca_digital_write_var" id="zw7RJm)H:1[LUwJ%xP`z">
+                                        <field name="STATE">LOW</field>
+                                        <value name="PIN">
+                                          <block type="variables_get" id="t0^d@7`Z)t6#l=O?`ATF">
+                                            <field name="VAR" id="jiYh~9W0IpzE+3^CGWdP">redLED</field>
+                                          </block>
+                                        </value>
+                                        <next>
+                                          <block type="ca_digital_write_var" id="PBI9W%0..._?n3u;3fp8">
+                                            <field name="STATE">HIGH</field>
+                                            <value name="PIN">
+                                              <block type="variables_get" id="PT9_[TKDT]bv!7:aafDx">
+                                                <field name="VAR" id="OPBuljntjF9@59TI7tv6">greenLED</field>
+                                              </block>
+                                            </value>
+                                            <next>
+                                              <block type="ca_serial_println" id="Pz:!=m+0j44*5@pbN]J1">
+                                                <value name="VALUE">
+                                                  <block type="text" id="C+#,5i6WM^Up;w?92+A$">
+                                                    <field name="TEXT">NORMAL CONDITION</field>
+                                                  </block>
+                                                </value>
+                                              </block>
+                                            </next>
+                                          </block>
+                                        </next>
+                                      </block>
+                                    </statement>
+                                    <next>
+                                      <block type="ca_delay" id="mQlI?L(AyHTjvB.5?S)+">
+                                        <value name="MILLISECONDS">
+                                          <block type="math_number" id="]S%Y1WNMx9e/3_izu)6}">
+                                            <field name="NUM">1000</field>
+                                          </block>
+                                        </value>
+                                      </block>
+                                    </next>
+                                  </block>
+                                </next>
+                              </block>
+                            </next>
+                          </block>
+                        </next>
+                      </block>
+                    </next>
+                  </block>
+                </next>
+              </block>
+            </next>
+          </block>
+        </next>
+      </block>
+    </statement>
+  </block>
+</xml>

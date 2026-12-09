@@ -34,3 +34,15 @@ READMEs but the files are not yet in the folders.
   is presented as fully working.
 
 *Prepared by Sweti Yadav, IoT & Embedded Systems Internship, Tarcin Robotics LLP.*
+
+
+## Tasks added in December 2026
+
+| Task | Folder |
+|---|---|
+| 4 | task-4-mbedo-block-tasks-g5-g6 |
+| 5 | task-5-mbedo-g7-g8-block-code |
+| 6 | task-6-oms-weekly-tasks |
+| 7 | task-7-press-to-buzz |
+
+Copyright (c) 2026 Sweti Yadav. All rights reserved.
