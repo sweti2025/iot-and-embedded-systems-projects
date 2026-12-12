@@ -20,6 +20,11 @@ could not be confirmed, the READMEs say so plainly.
 | `task-8-mbedo-block-code-g6-g7-g8/` | Task 8 - MbedO block code by grade: G6 W1-W4, then G7 W1-W4, then G8 W3 (6-8 Dec 2026) | Arduino (MbedO Flow blocks) | 9 (G6 W1-W4, G7 W1-W4, G8 W3) | MbedO Bug Report, block source files |
 | `task-9-ai-automation-oms-press-to-buzz/` | Task 9 - AI Automation task (OMS): Press to Buzz (9 Dec 2026) | MbedO Flow blocks | 1 | 4-page report, explanation video |
 
+## S2P community session
+
+- [From Chatting to Delegating - S2P Community session, 12 December 2026](s2p-community-session-12-dec-2026/) - the 14-slide deck (PDF and PPTX), the speaker
+  script and the four narrated demo videos from the talk.
+
 Each project folder has its own README with board details, components, pin-level
 circuit connections, code and available screenshots.
 
