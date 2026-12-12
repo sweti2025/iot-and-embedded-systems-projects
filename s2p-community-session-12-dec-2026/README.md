@@ -12,10 +12,14 @@ MbedO simulator while I check every pin it writes.
 | --- | --- |
 | `slides/S2P-AI-Agents-and-Antigravity-Sweti-Yadav.pdf` | The 14-slide deck as presented (PDF export) |
 | `slides/S2P-AI-Agents-and-Antigravity-Sweti-Yadav.pptx` | Editable PowerPoint version, with the demo clips embedded |
+| `speaker-script/S2P-Speaker-Script-Sweti-Yadav.pdf` | Slide-by-slide speaking script for all 14 slides |
 | `videos/01-antigravity-demo-narrated.mp4` | Antigravity answers a real prompt, end to end (slide 4) |
 | `videos/02-mbedo-components-narrated.mp4` | The six parts of the circuit, one at a time (slide 9) |
 | `videos/03-mbedo-block-build-narrated.mp4` | The flow being built block by block (slide 11) |
 | `videos/04-mbedo-ultrasonic-distance-demo.mp4` | The finished sketch running on the board (slide 12) |
+
+The script is the deck's own speaker notes, exported so it can be read on its own while presenting;
+the same notes are inside the PPTX under View &gt; Notes Page.
 
 The videos are embedded in the deck and play inside the slide in Present mode. A PDF export
 cannot carry video, so they are here as separate files; the PPTX keeps the embedded clips.
